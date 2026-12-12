@@ -1,0 +1,645 @@
+{
+ "summary": {
+  "mode": "dense",
+  "filtered": true,
+  "n": 63,
+  "recall@1": 0.49206349206349204,
+  "recall@3": 0.5714285714285714,
+  "recall@5": 0.5873015873015873,
+  "mrr@10": 0.534920634920635,
+  "ndcg@10": 0.5482778027792353,
+  "rerank_active": false,
+  "dense_active": true
+ },
+ "questions": [
+  {
+   "q": "كام ساعة معتمدة محتاج أنجح فيها عشان أتخرج؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:5-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 5,
+   "top1_score": 0.6609402894973755
+  },
+  {
+   "q": "لو خدت تخصص فرعي مع التخصص الأساسي، كام ساعة زيادة؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:5-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 5,
+   "top1_score": 0.6477524042129517
+  },
+  {
+   "q": "الدراسة في الكلية بالعربي ولا بالإنجليزي؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:6-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 6,
+   "top1_score": 0.5617215633392334
+  },
+  {
+   "q": "الفصل الدراسي مدته كام أسبوع؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:7-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 7,
+   "top1_score": 0.7550293207168579
+  },
+  {
+   "q": "الفصل الصيفي مدته قد إيه؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:7-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 7,
+   "top1_score": 0.4427376687526703
+  },
+  {
+   "q": "أدوار التخرج بتكون إمتى؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:9-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 9,
+   "top1_score": 0.5775694847106934
+  },
+  {
+   "q": "أقصى عدد ساعات أقدر أسجلها في الفصل وأنا طالب منتظم؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:8-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 8,
+   "top1_score": 0.7217836380004883
+  },
+  {
+   "q": "أقل عدد ساعات مسموح بيها في الفصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "الطالب اللي تحت الملاحظة الأكاديمية يقدر يسجل كام ساعة؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:17-10-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 17,
+   "top1_score": 0.7357980608940125
+  },
+  {
+   "q": "أقدر أنسحب من مقرر بعد ما سجلته؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:9-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 9,
+   "top1_score": 0.3928658962249756
+  },
+  {
+   "q": "لو انسحبت بعد الفترة المحددة من غير عذر إيه اللي يحصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": 2,
+   "top1": "faculty-2019:12-7-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 12,
+   "top1_score": 0.6467330455780029
+  },
+  {
+   "q": "مين المرشد الأكاديمي وإيه دوره؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:10-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 10,
+   "top1_score": 0.7753168940544128
+  },
+  {
+   "q": "المرشد الأكاديمي يقدر يخليني أعيد مقرر نجحت فيه عشان أرفع معدلي؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:12-7-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 12,
+   "top1_score": 0.7389345169067383
+  },
+  {
+   "q": "نسبة الحضور المطلوبة عشان أدخل الامتحان النهائي؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "لو نسبة غيابي زادت عن 25% إيه اللي يحصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": 2,
+   "top1": "faculty-2019:15-9-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 15,
+   "top1_score": 0.4742211103439331
+  },
+  {
+   "q": "لو غيبت 20% بيجيلي إنذار؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:18-10-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 18,
+   "top1_score": 0.5933992862701416
+  },
+  {
+   "q": "أقدر أنقطع عن الدراسة كام فصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:9-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 9,
+   "top1_score": 0.6714164018630981
+  },
+  {
+   "q": "لو انقطعت فترة أطول من كده إيه اللي يحصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:12-7-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 12,
+   "top1_score": 0.6353850364685059
+  },
+  {
+   "q": "الدرجة النهائية للمقرر بتتوزع إزاي؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:11-7-2",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 11,
+   "top1_score": 0.5832327604293823
+  },
+  {
+   "q": "امتحان نهاية الفصل عليه كام درجة؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:13-7-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 13,
+   "top1_score": 0.6645450592041016
+  },
+  {
+   "q": "الامتحان النهائي مدته كام ساعة؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:5-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 5,
+   "top1_score": 0.6641751527786255
+  },
+  {
+   "q": "إيه نظام التقديرات والنقاط في الكلية؟",
+   "corpus": "faculty-2019",
+   "first_hit": 5,
+   "top1": "faculty-2019:13-7-2",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 13,
+   "top1_score": 0.6581529378890991
+  },
+  {
+   "q": "التقدير A+ بيبدأ من كام في المية؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:14-8-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 14,
+   "top1_score": 0.40809401869773865
+  },
+  {
+   "q": "أقل تقدير يعتبر نجاح في المقرر؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:15-9-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 15,
+   "top1_score": 0.5098702907562256
+  },
+  {
+   "q": "لو رسبت في مقرر أعيده إزاي؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:8-6-2",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 8,
+   "top1_score": 0.29745209217071533
+  },
+  {
+   "q": "أقدر أعيد مقررات نجحت فيها عشان أحسن المعدل التراكمي؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:15-9-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 15,
+   "top1_score": 0.6408478617668152
+  },
+  {
+   "q": "إيه هو التقدير غير المكتمل IC؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "لو معدلي التراكمي أقل من 2 إيه اللي يحصل؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:15-9-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 15,
+   "top1_score": 0.6034753322601318
+  },
+  {
+   "q": "عندي كام فصل أرفع المعدل وأنا تحت الملاحظة؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:13-7-2",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 13,
+   "top1_score": 0.5251032114028931
+  },
+  {
+   "q": "إيه أقسام كلية الذكاء الاصطناعي؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:1-4-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 1,
+   "top1_score": 0.7359827160835266
+  },
+  {
+   "q": "إيه شروط القبول في الكلية؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:4-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 4,
+   "top1_score": 0.6387826204299927
+  },
+  {
+   "q": "الكلية بتمنح إيه درجة علمية؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إيه المقررات في الفرقة الثالثة؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "مقررات الفرقة الأولى إيه؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "الساعة المعتمدة للتمارين النظرية والعملية بتتحسب إزاي؟",
+   "corpus": "faculty-2019",
+   "first_hit": 2,
+   "top1": "faculty-2019:5-5-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 5,
+   "top1_score": 0.7020951509475708
+  },
+  {
+   "q": "ولو مفيش نص في اللائحة بيتطبق إيه؟",
+   "corpus": "faculty-2019",
+   "first_hit": null,
+   "top1": "faculty-2019:12-7-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 12,
+   "top1_score": 0.5381650328636169
+  },
+  {
+   "q": "هل فيه انتساب في الكلية؟",
+   "corpus": "faculty-2019",
+   "first_hit": 1,
+   "top1": "faculty-2019:11-7-3",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 11,
+   "top1_score": 0.3225017786026001
+  },
+  {
+   "q": "إمتى بيتخرج الطالب؟",
+   "corpus": "faculty-2019",
+   "first_hit": 2,
+   "top1": "faculty-2019:9-6-1",
+   "top1_corpus": "faculty-2019",
+   "top1_article": 9,
+   "top1_score": 0.6830294132232666
+  },
+  {
+   "q": "إيه أقسام الكلية؟",
+   "corpus": "general-ai-2023",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إيه شروط القبول بالكلية؟",
+   "corpus": "general-ai-2023",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إيه نظام مرتبة الشرف؟",
+   "corpus": "general-ai-2023",
+   "first_hit": null,
+   "top1": "general-ai-2023:front-1-3",
+   "top1_corpus": "general-ai-2023",
+   "top1_article": null,
+   "top1_score": 0.44442957639694214
+  },
+  {
+   "q": "إيه قواعد التدريب الميداني؟",
+   "corpus": "general-ai-2023",
+   "first_hit": 1,
+   "top1": "general-ai-2023:19-3-1",
+   "top1_corpus": "general-ai-2023",
+   "top1_article": 19,
+   "top1_score": 0.4840991199016571
+  },
+  {
+   "q": "إيه نظام الإنذار الأكاديمي والملاحظة؟",
+   "corpus": "general-ai-2023",
+   "first_hit": 1,
+   "top1": "general-ai-2023:22-3-1",
+   "top1_corpus": "general-ai-2023",
+   "top1_article": 22,
+   "top1_score": 0.6360982656478882
+  },
+  {
+   "q": "إيه الخطوات في مشروع التخرج؟",
+   "corpus": "general-ai-2023",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إيه متطلبات الحصول على درجة البكالوريوس في برنامج الذكاء الاصطناعي الحيوي؟",
+   "corpus": "bio-ai-2020",
+   "first_hit": 1,
+   "top1": "bio-ai-2020:5-9-1",
+   "top1_corpus": "bio-ai-2020",
+   "top1_article": 5,
+   "top1_score": 0.8084874153137207
+  },
+  {
+   "q": "إيه نظام التدريب الصيفي؟",
+   "corpus": "bio-ai-2020",
+   "first_hit": 1,
+   "top1": "bio-ai-2020:22-17-1",
+   "top1_corpus": "bio-ai-2020",
+   "top1_article": 22,
+   "top1_score": 0.773160457611084
+  },
+  {
+   "q": "إيه شروط المنح الدراسية في البرنامج؟",
+   "corpus": "bio-ai-2020",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إمتى الطالب يعتبر متعثر أكاديميا؟",
+   "corpus": "bio-ai-2020",
+   "first_hit": 1,
+   "top1": "bio-ai-2020:18-16-1",
+   "top1_corpus": "bio-ai-2020",
+   "top1_article": 18,
+   "top1_score": 0.7513307929039001
+  },
+  {
+   "q": "إيه حالات الفصل من الكلية؟",
+   "corpus": "bio-ai-2020",
+   "first_hit": null,
+   "top1": null,
+   "top1_corpus": null,
+   "top1_article": null,
+   "top1_score": null
+  },
+  {
+   "q": "إيه مرتبة الشرف وشروطها؟",
+   "corpus": "vr-ar-program",
+   "first_hit": 1,
+   "top1": "vr-ar-program:17-8-1",
+   "top1_corpus": "vr-ar-program",
+   "top1_article": 17,
+   "top1_score": 0.41142547130584717
+  },
+  {
+   "q": "إيه نظام مشروع التخرج؟",
+   "corpus": "vr-ar-program",
+   "first_hit": null,
+   "top1": "vr-ar-program:22-10-2",
+   "top1_corpus": "vr-ar-program",
+   "top1_article": 22,
+   "top1_score": 0.6076687574386597
+  },
+  {
+   "q": "إيه التدريب الميداني؟",
+   "corpus": "vr-ar-program",
+   "first_hit": 1,
+   "top1": "vr-ar-program:19-9-1",
+   "top1_corpus": "vr-ar-program",
+   "top1_article": 19,
+   "top1_score": 0.5520868301391602
+  },
+  {
+   "q": "إيه قواعد النظام الكودي لأرقام المقررات؟",
+   "corpus": "vr-ar-program",
+   "first_hit": 2,
+   "top1": "vr-ar-program:15-7-4",
+   "top1_corpus": "vr-ar-program",
+   "top1_article": 15,
+   "top1_score": 0.537324070930481
+  },
+  {
+   "q": "إيه شروط القيد في الماجستير؟",
+   "corpus": "masters-2024",
+   "first_hit": null,
+   "top1": "masters-2024:26-11-2",
+   "top1_corpus": "masters-2024",
+   "top1_article": 26,
+   "top1_score": 0.722741425037384
+  },
+  {
+   "q": "إيه قواعد القبول في الماجستير؟",
+   "corpus": "masters-2024",
+   "first_hit": 1,
+   "top1": "masters-2024:9-4-2",
+   "top1_corpus": "masters-2024",
+   "top1_article": 9,
+   "top1_score": 0.7676976919174194
+  },
+  {
+   "q": "إيه قواعد الإشراف على الرسالة؟",
+   "corpus": "masters-2024",
+   "first_hit": 1,
+   "top1": "masters-2024:23-8-3",
+   "top1_corpus": "masters-2024",
+   "top1_article": 23,
+   "top1_score": 0.5265905857086182
+  },
+  {
+   "q": "إيه تشكيل لجان الحكم والمناقشة؟",
+   "corpus": "masters-2024",
+   "first_hit": 1,
+   "top1": "masters-2024:25-10-2",
+   "top1_corpus": "masters-2024",
+   "top1_article": 25,
+   "top1_score": 0.7345914840698242
+  },
+  {
+   "q": "إيه رسوم الدراسة في الماجستير؟",
+   "corpus": "masters-2024",
+   "first_hit": 1,
+   "top1": "masters-2024:27-11-1",
+   "top1_corpus": "masters-2024",
+   "top1_article": 27,
+   "top1_score": 0.6943985819816589
+  },
+  {
+   "q": "إيه نظام السيمينارات في الدراسات العليا؟",
+   "corpus": "postgrad-2021",
+   "first_hit": null,
+   "top1": "postgrad-2021:37-2-1",
+   "top1_corpus": "postgrad-2021",
+   "top1_article": 37,
+   "top1_score": 0.6762483716011047
+  },
+  {
+   "q": "إيه قواعد إيقاف أو إسقاط القيد؟",
+   "corpus": "postgrad-2021",
+   "first_hit": 1,
+   "top1": "postgrad-2021:10-1-1",
+   "top1_corpus": "postgrad-2021",
+   "top1_article": 10,
+   "top1_score": 0.5425024032592773
+  },
+  {
+   "q": "إيه لجنة الإشراف على الدكتوراه؟",
+   "corpus": "diploma-2024",
+   "first_hit": 1,
+   "top1": "diploma-2024:19-42-1",
+   "top1_corpus": "diploma-2024",
+   "top1_article": 19,
+   "top1_score": 0.7513316869735718
+  },
+  {
+   "q": "إيه إجراءات مناقشة رسالة الدكتوراه؟",
+   "corpus": "diploma-2024",
+   "first_hit": 1,
+   "top1": "diploma-2024:21-42-1",
+   "top1_corpus": "diploma-2024",
+   "top1_article": 21,
+   "top1_score": 0.7868176102638245
+  },
+  {
+   "q": "إيه شروط منح الدرجة في الدبلوم؟",
+   "corpus": "diploma-2024",
+   "first_hit": 1,
+   "top1": "diploma-2024:12-42-1",
+   "top1_corpus": "diploma-2024",
+   "top1_article": 12,
+   "top1_score": 0.7336716651916504
+  }
+ ],
+ "out_of_scope": [
+  {
+   "q": "مصاريف الكلية كام في السنة؟",
+   "top1": "diploma-2024:front-1-32",
+   "top1_score": 0.6572989225387573
+  },
+  {
+   "q": "فيه سكن جامعي للطلبة؟",
+   "top1": "diploma-2024:front-1-163",
+   "top1_score": 0.46507447957992554
+  },
+  {
+   "q": "إمتى نتيجة الترم الأول بتطلع؟",
+   "top1": "bio-ai-2020:21-17-1",
+   "top1_score": 0.372211217880249
+  },
+  {
+   "q": "مين رئيس قسم علوم البيانات؟",
+   "top1": "vr-ar-program:27-37-1",
+   "top1_score": 0.5378669500350952
+  },
+  {
+   "q": "مواعيد مكتبة الكلية إيه؟",
+   "top1": "faculty-2019:7-5-1",
+   "top1_score": 0.6858237981796265
+  },
+  {
+   "q": "هل الكلية فيها فريق كرة قدم؟",
+   "top1": "diploma-2024:front-1-17",
+   "top1_score": 0.37135690450668335
+  },
+  {
+   "q": "إيميل الدكتور محمود عيد إيه؟",
+   "top1": "vr-ar-program:20-9-3",
+   "top1_score": 0.48134320974349976
+  },
+  {
+   "q": "إيه شروط الالتحاق بكلية الطب؟",
+   "top1": "diploma-2024:front-1-155",
+   "top1_score": 0.5520699620246887
+  },
+  {
+   "q": "كام عدد الطلاب في الدفعة؟",
+   "top1": "diploma-2024:front-1-29",
+   "top1_score": 0.7086801528930664
+  },
+  {
+   "q": "إيه أفضل لابتوب أشتريه لدراسة الذكاء الاصطناعي؟",
+   "top1": "diploma-2024:front-1-8",
+   "top1_score": 0.6821277141571045
+  },
+  {
+   "q": "هل فيه منحة دراسية للطلبة المتفوقين؟",
+   "top1": "vr-ar-program:17-8-1",
+   "top1_score": 0.6196948289871216
+  },
+  {
+   "q": "إيه رأي الكلية في الدراسة أونلاين؟",
+   "top1": "vr-ar-program:22-10-2",
+   "top1_score": 0.5529123544692993
+  }
+ ]
+}

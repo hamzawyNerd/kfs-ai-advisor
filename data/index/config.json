@@ -1,0 +1,142 @@
+{
+ "built_at": "2026-12-12T23:03:06",
+ "n_chunks": 689,
+ "corpora": [
+  {
+   "id": "faculty-2019",
+   "title": "اللائحة الداخلية لكلية الذكاء الاصطناعي - مرحلة البكالوريوس (2019)",
+   "short": "لائحة الكلية 2019",
+   "level": "undergraduate",
+   "scope": "الكلية - كل البرامج",
+   "year": "2019",
+   "authority": "primary",
+   "note": "اللائحة الأم لمرحلة البكالوريوس، منشورة على موقع الجامعة",
+   "url": "http://www.kfs.edu.eg/ai/pdf/186202314351543.pdf"
+  },
+  {
+   "id": "general-ai-2023",
+   "title": "لائحة برنامج الذكاء الاصطناعي العام (2023)",
+   "short": "لائحة الذكاء الاصطناعي العام 2023",
+   "level": "undergraduate",
+   "scope": "برنامج الذكاء الاصطناعي العام",
+   "year": "2023",
+   "authority": "primary",
+   "note": "أحدث لائحة برامج في مرحلة البكالوريوس بحوزتنا",
+   "url": ""
+  },
+  {
+   "id": "bio-ai-2020",
+   "title": "لائحة برنامج الذكاء الاصطناعي الحيوي (2020)",
+   "short": "لائحة الذكاء الاصطناعي الحيوي 2020",
+   "level": "undergraduate",
+   "scope": "برنامج الذكاء الاصطناعي الحيوي",
+   "year": "2020",
+   "authority": "primary",
+   "note": "برنامج خاص بمصروفات، له لائحة منفصلة",
+   "url": ""
+  },
+  {
+   "id": "vr-ar-program",
+   "title": "لائحة برنامج الواقع الافتراضي والمعزز",
+   "short": "لائحة الواقع الافتراضي والمعزز",
+   "level": "undergraduate",
+   "scope": "برنامج الواقع الافتراضي والمعزز",
+   "year": "",
+   "authority": "primary",
+   "note": "لائحة برنامج بكالوريوس، 27 مادة",
+   "url": ""
+  },
+  {
+   "id": "masters-2024",
+   "title": "لائحة الماجستير (10-9-2024)",
+   "short": "لائحة الماجستير 2024",
+   "level": "postgraduate",
+   "scope": "الدراسات العليا - ماجستير",
+   "year": "2024",
+   "authority": "primary",
+   "note": "الأحدث والأخص لأسئلة الماجستير: القيد والإشراف والرسالة والامتحان",
+   "url": ""
+  },
+  {
+   "id": "diploma-2024",
+   "title": "لائحة الدبلوم الأكاديمي في الذكاء الاصطناعي (2024-2025)",
+   "short": "لائحة الدبلوم الأكاديمي 2024",
+   "level": "postgraduate",
+   "scope": "الدراسات العليا - دبلوم أكاديمي",
+   "year": "2024",
+   "authority": "primary",
+   "note": "الأحدث والأخص لأسئلة الدبلوم الأكاديمي",
+   "url": ""
+  },
+  {
+   "id": "postgrad-2021",
+   "title": "اللائحة الداخلية للدراسات العليا (2021 مع تعديلات لاحقة) - النسخة الكاملة",
+   "short": "لائحة الدراسات العليا 2021",
+   "level": "postgraduate",
+   "scope": "الدراسات العليا - دبلوم وماجستير ودكتوراه",
+   "year": "2021",
+   "authority": "secondary",
+   "note": "النسخة الكاملة (26 مادة، 185 ألف حرف). نسخة أقصر بنفس الاسم (38 مادة، 97 ألف حرف) لم تُفهرس: نفس القواعد بصياغة وترقيم مختلف، والمادة 18 فيها تقول الدبلوم المهني بدل التطبيقي",
+   "url": ""
+  }
+ ],
+ "documents": [
+  {
+   "id": "faculty-2019",
+   "pages": 42,
+   "chunks": 64,
+   "articles": 23,
+   "scanned_pages": []
+  },
+  {
+   "id": "general-ai-2023",
+   "pages": 44,
+   "chunks": 75,
+   "articles": 27,
+   "scanned_pages": [
+    1,
+    2,
+    6
+   ]
+  },
+  {
+   "id": "bio-ai-2020",
+   "pages": 48,
+   "chunks": 79,
+   "articles": 26,
+   "scanned_pages": [
+    2
+   ]
+  },
+  {
+   "id": "vr-ar-program",
+   "pages": 45,
+   "chunks": 84,
+   "articles": 27,
+   "scanned_pages": []
+  },
+  {
+   "id": "masters-2024",
+   "pages": 17,
+   "chunks": 60,
+   "articles": 31,
+   "scanned_pages": []
+  },
+  {
+   "id": "diploma-2024",
+   "pages": 63,
+   "chunks": 213,
+   "articles": 28,
+   "scanned_pages": []
+  },
+  {
+   "id": "postgrad-2021",
+   "pages": 77,
+   "chunks": 114,
+   "articles": 37,
+   "scanned_pages": []
+  }
+ ],
+ "dense": true,
+ "embed_model": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+}

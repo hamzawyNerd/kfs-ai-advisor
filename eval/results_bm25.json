@@ -1,0 +1,785 @@
+{
+ "summary": {
+  "mode": "bm25",
+  "n": 38,
+  "recall@1": 0.47368421052631576,
+  "recall@3": 0.6842105263157895,
+  "recall@5": 0.7631578947368421,
+  "mrr@10": 0.6035818713450292,
+  "ndcg@10": 0.6674393076704166,
+  "rerank_active": false,
+  "dense_active": false
+ },
+ "questions": [
+  {
+   "q": "كام ساعة معتمدة محتاج أنجح فيها عشان أتخرج؟",
+   "first_hit": 3,
+   "top1": "art21-6",
+   "top1_article": 21,
+   "top1_page": 11,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 8.535755157470703,
+   "rerank_top1": null,
+   "top5": [
+    "art21-6",
+    "art8-1",
+    "art5-1",
+    "art10-1",
+    "art17-1"
+   ]
+  },
+  {
+   "q": "لو خدت تخصص فرعي مع التخصص الأساسي، كام ساعة زيادة؟",
+   "first_hit": 1,
+   "top1": "art5-1",
+   "top1_article": 5,
+   "top1_page": 5,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 17.4091796875,
+   "rerank_top1": null,
+   "top5": [
+    "art5-1",
+    "art21-6",
+    "art8-1",
+    "art21-7",
+    "art17-1"
+   ]
+  },
+  {
+   "q": "الدراسة في الكلية بالعربي ولا بالإنجليزي؟",
+   "first_hit": 6,
+   "top1": "art11-1",
+   "top1_article": 11,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 14.693185806274414,
+   "rerank_top1": null,
+   "top5": [
+    "art11-1",
+    "art12-1",
+    "art8-2",
+    "art8-1",
+    "art21-1"
+   ]
+  },
+  {
+   "q": "الفصل الدراسي مدته كام أسبوع؟",
+   "first_hit": 2,
+   "top1": "art13-1",
+   "top1_article": 13,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 14.16845417022705,
+   "rerank_top1": null,
+   "top5": [
+    "art13-1",
+    "art7-1",
+    "art17-2",
+    "art17-1",
+    "art12-1"
+   ]
+  },
+  {
+   "q": "الفصل الصيفي مدته قد إيه؟",
+   "first_hit": 2,
+   "top1": "art17-2",
+   "top1_article": 17,
+   "top1_page": 10,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 19.786659240722656,
+   "rerank_top1": null,
+   "top5": [
+    "art17-2",
+    "art7-1",
+    "art13-1",
+    "art17-1",
+    "art13-2"
+   ]
+  },
+  {
+   "q": "أدوار التخرج بتكون إمتى؟",
+   "first_hit": 1,
+   "top1": "art7-1",
+   "top1_article": 7,
+   "top1_page": 5,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 13.049491882324219,
+   "rerank_top1": null,
+   "top5": [
+    "art7-1",
+    "art21-6",
+    "art19-2",
+    "art21-5",
+    "art21-1"
+   ]
+  },
+  {
+   "q": "أقصى عدد ساعات أقدر أسجلها في الفصل وأنا طالب منتظم؟",
+   "first_hit": 8,
+   "top1": "art21-6",
+   "top1_article": 21,
+   "top1_page": 11,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 10.405891418457031,
+   "rerank_top1": null,
+   "top5": [
+    "art21-6",
+    "art10-1",
+    "art9-1",
+    "art12-1",
+    "art17-2"
+   ]
+  },
+  {
+   "q": "أقل عدد ساعات مسموح بيها في الفصل؟",
+   "first_hit": null,
+   "top1": "art9-1",
+   "top1_article": 9,
+   "top1_page": 6,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 8.95002555847168,
+   "rerank_top1": null,
+   "top5": [
+    "art9-1",
+    "art17-2",
+    "art13-1",
+    "art13-2",
+    "art7-1"
+   ]
+  },
+  {
+   "q": "الطالب اللي تحت الملاحظة الأكاديمية يقدر يسجل كام ساعة؟",
+   "first_hit": 1,
+   "top1": "art17-1",
+   "top1_article": 17,
+   "top1_page": 10,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 41.76830291748047,
+   "rerank_top1": null,
+   "top5": [
+    "art17-1",
+    "art14-2",
+    "art8-1",
+    "art5-1",
+    "art21-6"
+   ]
+  },
+  {
+   "q": "أقدر أنسحب من مقرر بعد ما سجلته؟",
+   "first_hit": 1,
+   "top1": "art9-1",
+   "top1_article": 9,
+   "top1_page": 6,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 7.804396629333496,
+   "rerank_top1": null,
+   "top5": [
+    "art9-1",
+    "art12-1",
+    "art6-1",
+    "art16-2",
+    "art13-1"
+   ]
+  },
+  {
+   "q": "لو انسحبت بعد الفترة المحددة من غير عذر إيه اللي يحصل؟",
+   "first_hit": 1,
+   "top1": "art9-1",
+   "top1_article": 9,
+   "top1_page": 6,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 17.793071746826172,
+   "rerank_top1": null,
+   "top5": [
+    "art9-1",
+    "art12-1",
+    "art11-2",
+    "art19-2",
+    "art11-1"
+   ]
+  },
+  {
+   "q": "مين المرشد الأكاديمي وإيه دوره؟",
+   "first_hit": 1,
+   "top1": "art10-1",
+   "top1_article": 10,
+   "top1_page": 6,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 20.772701263427734,
+   "rerank_top1": null,
+   "top5": [
+    "art10-1",
+    "art8-2",
+    "art16-1",
+    "art19-1",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "المرشد الأكاديمي يقدر يخليني أعيد مقرر نجحت فيه عشان أرفع معدلي؟",
+   "first_hit": 1,
+   "top1": "art10-1",
+   "top1_article": 10,
+   "top1_page": 6,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 20.772701263427734,
+   "rerank_top1": null,
+   "top5": [
+    "art10-1",
+    "art8-2",
+    "art16-1",
+    "art19-1",
+    "art15-1"
+   ]
+  },
+  {
+   "q": "نسبة الحضور المطلوبة عشان أدخل الامتحان النهائي؟",
+   "first_hit": 1,
+   "top1": "art11-1",
+   "top1_article": 11,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 23.90481185913086,
+   "rerank_top1": null,
+   "top5": [
+    "art11-1",
+    "art11-2",
+    "art18-1",
+    "art8-2",
+    "art9-1"
+   ]
+  },
+  {
+   "q": "لو نسبة غيابي زادت عن 25% إيه اللي يحصل؟",
+   "first_hit": 2,
+   "top1": "p25-1",
+   "top1_article": null,
+   "top1_page": 25,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 5.204936504364014,
+   "rerank_top1": null,
+   "top5": [
+    "p25-1",
+    "art11-1",
+    "art18-1",
+    "art1-2",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "لو غيبت 20% بيجيلي إنذار؟",
+   "first_hit": null,
+   "top1": "art13-2",
+   "top1_article": 13,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 4.769327640533447,
+   "rerank_top1": null,
+   "top5": [
+    "art13-2",
+    "p20-1",
+    "art13-1",
+    "art17-1",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "أقدر أنقطع عن الدراسة كام فصل؟",
+   "first_hit": 1,
+   "top1": "art12-1",
+   "top1_article": 12,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 14.81362533569336,
+   "rerank_top1": null,
+   "top5": [
+    "art12-1",
+    "art7-1",
+    "art6-1",
+    "art5-1",
+    "art8-1"
+   ]
+  },
+  {
+   "q": "لو انقطعت فترة أطول من كده إيه اللي يحصل؟",
+   "first_hit": 1,
+   "top1": "art12-1",
+   "top1_article": 12,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 4.41843318939209,
+   "rerank_top1": null,
+   "top5": [
+    "art12-1",
+    "art9-1",
+    "art7-1",
+    "art14-3",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "الدرجة النهائية للمقرر بتتوزع إزاي؟",
+   "first_hit": 2,
+   "top1": "art11-2",
+   "top1_article": 11,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 16.734846115112305,
+   "rerank_top1": null,
+   "top5": [
+    "art11-2",
+    "art13-1",
+    "art7-1",
+    "art11-1",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "امتحان نهاية الفصل عليه كام درجة؟",
+   "first_hit": 1,
+   "top1": "art13-1",
+   "top1_article": 13,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 21.34878921508789,
+   "rerank_top1": null,
+   "top5": [
+    "art13-1",
+    "art7-1",
+    "art17-2",
+    "art12-1",
+    "art17-1"
+   ]
+  },
+  {
+   "q": "الامتحان النهائي مدته كام ساعة؟",
+   "first_hit": 5,
+   "top1": "art11-2",
+   "top1_article": 11,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 22.3692569732666,
+   "rerank_top1": null,
+   "top5": [
+    "art11-2",
+    "art11-1",
+    "art18-1",
+    "art9-1",
+    "art13-1"
+   ]
+  },
+  {
+   "q": "إيه نظام التقديرات والنقاط في الكلية؟",
+   "first_hit": 1,
+   "top1": "art14-1",
+   "top1_article": 14,
+   "top1_page": 8,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 7.354260444641113,
+   "rerank_top1": null,
+   "top5": [
+    "art14-1",
+    "art16-1",
+    "art19-2",
+    "art9-1",
+    "art17-2"
+   ]
+  },
+  {
+   "q": "التقدير A+ بيبدأ من كام في المية؟",
+   "first_hit": 1,
+   "top1": "art14-3",
+   "top1_article": 14,
+   "top1_page": 8,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 9.477066993713379,
+   "rerank_top1": null,
+   "top5": [
+    "art14-3",
+    "art14-1",
+    "art16-1",
+    "front-1",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "أقل تقدير يعتبر نجاح في المقرر؟",
+   "first_hit": 1,
+   "top1": "art14-1",
+   "top1_article": 14,
+   "top1_page": 8,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 10.178545951843262,
+   "rerank_top1": null,
+   "top5": [
+    "art14-1",
+    "art18-1",
+    "art9-1",
+    "art14-3",
+    "art14-2"
+   ]
+  },
+  {
+   "q": "لو رسبت في مقرر أعيده إزاي؟",
+   "first_hit": 9,
+   "top1": "art6-1",
+   "top1_article": 6,
+   "top1_page": 5,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 3.014063596725464,
+   "rerank_top1": null,
+   "top5": [
+    "art6-1",
+    "art16-2",
+    "art9-1",
+    "art13-1",
+    "art16-1"
+   ]
+  },
+  {
+   "q": "أقدر أعيد مقررات نجحت فيها عشان أحسن المعدل التراكمي؟",
+   "first_hit": 2,
+   "top1": "art14-2",
+   "top1_article": 14,
+   "top1_page": 8,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 17.45001220703125,
+   "rerank_top1": null,
+   "top5": [
+    "art14-2",
+    "art15-1",
+    "art13-2",
+    "art14-3",
+    "art10-1"
+   ]
+  },
+  {
+   "q": "إيه هو التقدير غير المكتمل IC؟",
+   "first_hit": 3,
+   "top1": "art14-3",
+   "top1_article": 14,
+   "top1_page": 8,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 9.477066993713379,
+   "rerank_top1": null,
+   "top5": [
+    "art14-3",
+    "art14-1",
+    "art16-1",
+    "art11-2",
+    "art12-1"
+   ]
+  },
+  {
+   "q": "لو معدلي التراكمي أقل من 2 إيه اللي يحصل؟",
+   "first_hit": 6,
+   "top1": "art13-2",
+   "top1_article": 13,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 11.418597221374512,
+   "rerank_top1": null,
+   "top5": [
+    "art13-2",
+    "art14-3",
+    "art15-1",
+    "art14-2",
+    "art21-6"
+   ]
+  },
+  {
+   "q": "عندي كام فصل أرفع المعدل وأنا تحت الملاحظة؟",
+   "first_hit": 1,
+   "top1": "art17-1",
+   "top1_article": 17,
+   "top1_page": 10,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 25.841907501220703,
+   "rerank_top1": null,
+   "top5": [
+    "art17-1",
+    "art14-2",
+    "art8-1",
+    "art13-2",
+    "art10-1"
+   ]
+  },
+  {
+   "q": "إيه أقسام كلية الذكاء الاصطناعي؟",
+   "first_hit": 4,
+   "top1": "art3-1",
+   "top1_article": 3,
+   "top1_page": 5,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 17.49806022644043,
+   "rerank_top1": null,
+   "top5": [
+    "art3-1",
+    "art1-6",
+    "art6-1",
+    "art2-1",
+    "art1-5"
+   ]
+  },
+  {
+   "q": "إيه شروط القبول في الكلية؟",
+   "first_hit": 1,
+   "top1": "art4-1",
+   "top1_article": 4,
+   "top1_page": 5,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 17.91778564453125,
+   "rerank_top1": null,
+   "top5": [
+    "art4-1",
+    "art19-2",
+    "art9-1",
+    "art17-2",
+    "art11-1"
+   ]
+  },
+  {
+   "q": "الكلية بتمنح إيه درجة علمية؟",
+   "first_hit": null,
+   "top1": "art11-1",
+   "top1_article": 11,
+   "top1_page": 7,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 7.7977776527404785,
+   "rerank_top1": null,
+   "top5": [
+    "art11-1",
+    "art19-2",
+    "art21-6",
+    "art11-2",
+    "art9-1"
+   ]
+  },
+  {
+   "q": "إيه المقررات في الفرقة الثالثة؟",
+   "first_hit": 2,
+   "top1": "p32-1",
+   "top1_article": null,
+   "top1_page": 32,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 19.290409088134766,
+   "rerank_top1": null,
+   "top5": [
+    "p32-1",
+    "p18-1",
+    "art19-2",
+    "p20-1",
+    "art21-6"
+   ]
+  },
+  {
+   "q": "مقررات الفرقة الأولى إيه؟",
+   "first_hit": null,
+   "top1": "p20-1",
+   "top1_article": null,
+   "top1_page": 20,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 21.7462158203125,
+   "rerank_top1": null,
+   "top5": [
+    "p20-1",
+    "art21-6",
+    "p25-3",
+    "p32-1",
+    "art21-3"
+   ]
+  },
+  {
+   "q": "الساعة المعتمدة للتمارين النظرية والعملية بتتحسب إزاي؟",
+   "first_hit": 1,
+   "top1": "art22-1",
+   "top1_article": 22,
+   "top1_page": 15,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 23.690196990966797,
+   "rerank_top1": null,
+   "top5": [
+    "art22-1",
+    "art5-1",
+    "front-1",
+    "art14-1",
+    "art8-1"
+   ]
+  },
+  {
+   "q": "ولو مفيش نص في اللائحة بيتطبق إيه؟",
+   "first_hit": 1,
+   "top1": "art20-1",
+   "top1_article": 20,
+   "top1_page": 11,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 21.437755584716797,
+   "rerank_top1": null,
+   "top5": [
+    "art20-1",
+    "front-1",
+    "art5-1",
+    "art1-2",
+    "art1-4"
+   ]
+  },
+  {
+   "q": "هل فيه انتساب في الكلية؟",
+   "first_hit": 4,
+   "top1": "art19-2",
+   "top1_article": 19,
+   "top1_page": 10,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 5.846772193908691,
+   "rerank_top1": null,
+   "top5": [
+    "art19-2",
+    "art9-1",
+    "art17-2",
+    "art11-1",
+    "art8-1"
+   ]
+  },
+  {
+   "q": "إمتى بيتخرج الطالب؟",
+   "first_hit": null,
+   "top1": "art16-2",
+   "top1_article": 16,
+   "top1_page": 9,
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "bm25_top1": 7.383193016052246,
+   "rerank_top1": null,
+   "top5": [
+    "art16-2",
+    "art11-1",
+    "art13-2",
+    "art21-5",
+    "art10-1"
+   ]
+  }
+ ],
+ "out_of_scope": [
+  {
+   "q": "مصاريف الكلية كام في السنة؟",
+   "top1": "art14-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "فيه سكن جامعي للطلبة؟",
+   "top1": "art15-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "إمتى نتيجة الترم الأول بتطلع؟",
+   "top1": "art7-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "مين رئيس قسم علوم البيانات؟",
+   "top1": "art21-2",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "مواعيد مكتبة الكلية إيه؟",
+   "top1": "art19-2",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "هل الكلية فيها فريق كرة قدم؟",
+   "top1": "art11-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "إيميل الدكتور محمود عيد إيه؟",
+   "top1": "front-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "إيه شروط الالتحاق بكلية الطب؟",
+   "top1": "art4-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "كام عدد الطلاب في الدفعة؟",
+   "top1": "art8-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "إيه أفضل لابتوب أشتريه لدراسة الذكاء الاصطناعي؟",
+   "top1": "art1-6",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "هل فيه منحة دراسية للطلبة المتفوقين؟",
+   "top1": "art5-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  },
+  {
+   "q": "إيه رأي الكلية في الدراسة أونلاين؟",
+   "top1": "art12-1",
+   "top1_score": 0.0,
+   "dense_top1": 0.0,
+   "rerank_top1": null
+  }
+ ]
+}

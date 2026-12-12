@@ -1,0 +1,63 @@
+{"q": "كام ساعة معتمدة محتاج أنجح فيها عشان أتخرج؟", "gold_articles": [5], "gold_pages": [], "note": "144 ساعة معتمدة على 8 فصول على الأقل", "corpus": "faculty-2019"}
+{"q": "لو خدت تخصص فرعي مع التخصص الأساسي، كام ساعة زيادة؟", "gold_articles": [5], "gold_pages": [], "note": "15 ساعة معتمدة إضافية", "corpus": "faculty-2019"}
+{"q": "الدراسة في الكلية بالعربي ولا بالإنجليزي؟", "gold_articles": [6], "gold_pages": [], "note": "باللغتين حسب المقرر", "corpus": "faculty-2019"}
+{"q": "الفصل الدراسي مدته كام أسبوع؟", "gold_articles": [7], "gold_pages": [], "note": "15 أسبوعا", "corpus": "faculty-2019"}
+{"q": "الفصل الصيفي مدته قد إيه؟", "gold_articles": [7], "gold_pages": [], "note": "8 أسابيع", "corpus": "faculty-2019"}
+{"q": "أدوار التخرج بتكون إمتى؟", "gold_articles": [7], "gold_pages": [], "note": "يناير / يونيو / سبتمبر", "corpus": "faculty-2019"}
+{"q": "أقصى عدد ساعات أقدر أسجلها في الفصل وأنا طالب منتظم؟", "gold_articles": [8], "gold_pages": [], "note": "21 ساعة كحد أقصى", "corpus": "faculty-2019"}
+{"q": "أقل عدد ساعات مسموح بيها في الفصل؟", "gold_articles": [8], "gold_pages": [], "note": "12 ساعة كحد أدنى", "corpus": "faculty-2019"}
+{"q": "الطالب اللي تحت الملاحظة الأكاديمية يقدر يسجل كام ساعة؟", "gold_articles": [8, 17], "gold_pages": [], "note": "اللائحة تقول 15 في المادة 8 و12 في المادة 17", "corpus": "faculty-2019"}
+{"q": "أقدر أنسحب من مقرر بعد ما سجلته؟", "gold_articles": [9], "gold_pages": [], "note": "الانسحاب خلال فترة تعلنها الكلية", "corpus": "faculty-2019"}
+{"q": "لو انسحبت بعد الفترة المحددة من غير عذر إيه اللي يحصل؟", "gold_articles": [9], "gold_pages": [], "note": "يحتسب راسب", "corpus": "faculty-2019"}
+{"q": "مين المرشد الأكاديمي وإيه دوره؟", "gold_articles": [10], "gold_pages": [], "note": "يعينه وكيل الكلية ويتابع الطالب", "corpus": "faculty-2019"}
+{"q": "المرشد الأكاديمي يقدر يخليني أعيد مقرر نجحت فيه عشان أرفع معدلي؟", "gold_articles": [10], "gold_pages": [], "note": "لا يجوز، لكن 6 ساعات اختيارية بحد أقصى", "corpus": "faculty-2019"}
+{"q": "نسبة الحضور المطلوبة عشان أدخل الامتحان النهائي؟", "gold_articles": [11], "gold_pages": [], "note": "75%", "corpus": "faculty-2019"}
+{"q": "لو نسبة غيابي زادت عن 25% إيه اللي يحصل؟", "gold_articles": [11, 18], "gold_pages": [], "note": "حرمان من الامتحان", "corpus": "faculty-2019"}
+{"q": "لو غيبت 20% بيجيلي إنذار؟", "gold_articles": [18], "gold_pages": [], "note": "إنذار عند 20%", "corpus": "faculty-2019"}
+{"q": "أقدر أنقطع عن الدراسة كام فصل؟", "gold_articles": [12], "gold_pages": [], "note": "فصلين متتاليين أو ثلاثة غير متتالية", "corpus": "faculty-2019"}
+{"q": "لو انقطعت فترة أطول من كده إيه اللي يحصل؟", "gold_articles": [12], "gold_pages": [], "note": "يفصل من الكلية", "corpus": "faculty-2019"}
+{"q": "الدرجة النهائية للمقرر بتتوزع إزاي؟", "gold_articles": [13], "gold_pages": [], "note": "60 نهائي + 20 ميد + 10 عملي + 10 شفهي", "corpus": "faculty-2019"}
+{"q": "امتحان نهاية الفصل عليه كام درجة؟", "gold_articles": [13], "gold_pages": [], "note": "60 درجة", "corpus": "faculty-2019"}
+{"q": "الامتحان النهائي مدته كام ساعة؟", "gold_articles": [13], "gold_pages": [], "note": "ساعتين على الأكثر", "corpus": "faculty-2019"}
+{"q": "إيه نظام التقديرات والنقاط في الكلية؟", "gold_articles": [14], "gold_pages": [], "note": "جدول A+ إلى F بالنقاط", "corpus": "faculty-2019"}
+{"q": "التقدير A+ بيبدأ من كام في المية؟", "gold_articles": [14], "gold_pages": [], "note": "90% فأكثر", "corpus": "faculty-2019"}
+{"q": "أقل تقدير يعتبر نجاح في المقرر؟", "gold_articles": [14], "gold_pages": [], "note": "متوسط 1.7", "corpus": "faculty-2019"}
+{"q": "لو رسبت في مقرر أعيده إزاي؟", "gold_articles": [15], "gold_pages": [], "note": "إعادة دراسة وامتحان وتحتسب الدرجات الفعلية", "corpus": "faculty-2019"}
+{"q": "أقدر أعيد مقررات نجحت فيها عشان أحسن المعدل التراكمي؟", "gold_articles": [15], "gold_pages": [], "note": "أربعة مقررات بحد أقصى بتقدير مقبول", "corpus": "faculty-2019"}
+{"q": "إيه هو التقدير غير المكتمل IC؟", "gold_articles": [16], "gold_pages": [], "note": "تقدير مؤقت لعدم استكمال المتطلبات", "corpus": "faculty-2019"}
+{"q": "لو معدلي التراكمي أقل من 2 إيه اللي يحصل؟", "gold_articles": [17], "gold_pages": [], "note": "ملاحظة أكاديمية", "corpus": "faculty-2019"}
+{"q": "عندي كام فصل أرفع المعدل وأنا تحت الملاحظة؟", "gold_articles": [17], "gold_pages": [], "note": "ثلاثة فصول متتالية كحد أقصى", "corpus": "faculty-2019"}
+{"q": "إيه أقسام كلية الذكاء الاصطناعي؟", "gold_articles": [2], "gold_pages": [], "note": "أربعة أقسام", "corpus": "faculty-2019"}
+{"q": "إيه شروط القبول في الكلية؟", "gold_articles": [4], "gold_pages": [], "note": "ثانوية عامة علمي علوم أو رياضة عبر التنسيق", "corpus": "faculty-2019"}
+{"q": "الكلية بتمنح إيه درجة علمية؟", "gold_articles": [3], "gold_pages": [], "note": "بكالوريوس في علوم الذكاء الاصطناعي", "corpus": "faculty-2019"}
+{"q": "إيه المقررات في الفرقة الثالثة؟", "gold_articles": [23], "gold_pages": [], "note": "جدول 3 الخطة الدراسية للفرقة الثالثة", "corpus": "faculty-2019"}
+{"q": "مقررات الفرقة الأولى إيه؟", "gold_articles": [23], "gold_pages": [], "note": "جدول 1", "corpus": "faculty-2019"}
+{"q": "الساعة المعتمدة للتمارين النظرية والعملية بتتحسب إزاي؟", "gold_articles": [22], "gold_pages": [], "note": "كل ساعتين بساعة معتمدة", "corpus": "faculty-2019"}
+{"q": "ولو مفيش نص في اللائحة بيتطبق إيه؟", "gold_articles": [20], "gold_pages": [], "note": "قانون تنظيم الجامعات", "corpus": "faculty-2019"}
+{"q": "هل فيه انتساب في الكلية؟", "gold_articles": [11], "gold_pages": [], "note": "الدراسة نظامية ولا يجوز الانتساب", "corpus": "faculty-2019"}
+{"q": "إمتى بيتخرج الطالب؟", "gold_articles": [7], "gold_pages": [], "note": "نهاية كل فصل دراسي", "corpus": "faculty-2019"}
+{"q": "إيه أقسام الكلية؟", "corpus": "general-ai-2023", "gold_articles": [2], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه شروط القبول بالكلية؟", "corpus": "general-ai-2023", "gold_articles": [4], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه نظام مرتبة الشرف؟", "corpus": "general-ai-2023", "gold_articles": [17], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه قواعد التدريب الميداني؟", "corpus": "general-ai-2023", "gold_articles": [19], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه نظام الإنذار الأكاديمي والملاحظة؟", "corpus": "general-ai-2023", "gold_articles": [22], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه الخطوات في مشروع التخرج؟", "corpus": "general-ai-2023", "gold_articles": [14], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه متطلبات الحصول على درجة البكالوريوس في برنامج الذكاء الاصطناعي الحيوي؟", "corpus": "bio-ai-2020", "gold_articles": [5], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه نظام التدريب الصيفي؟", "corpus": "bio-ai-2020", "gold_articles": [22], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه شروط المنح الدراسية في البرنامج؟", "corpus": "bio-ai-2020", "gold_articles": [23], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إمتى الطالب يعتبر متعثر أكاديميا؟", "corpus": "bio-ai-2020", "gold_articles": [18], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه حالات الفصل من الكلية؟", "corpus": "bio-ai-2020", "gold_articles": [20], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه مرتبة الشرف وشروطها؟", "corpus": "vr-ar-program", "gold_articles": [17], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه نظام مشروع التخرج؟", "corpus": "vr-ar-program", "gold_articles": [14], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه التدريب الميداني؟", "corpus": "vr-ar-program", "gold_articles": [19], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه قواعد النظام الكودي لأرقام المقررات؟", "corpus": "vr-ar-program", "gold_articles": [25], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه شروط القيد في الماجستير؟", "corpus": "masters-2024", "gold_articles": [6], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه قواعد القبول في الماجستير؟", "corpus": "masters-2024", "gold_articles": [9], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه قواعد الإشراف على الرسالة؟", "corpus": "masters-2024", "gold_articles": [23], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه تشكيل لجان الحكم والمناقشة؟", "corpus": "masters-2024", "gold_articles": [25], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه رسوم الدراسة في الماجستير؟", "corpus": "masters-2024", "gold_articles": [27], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه نظام السيمينارات في الدراسات العليا؟", "corpus": "postgrad-2021", "gold_articles": [14], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه قواعد إيقاف أو إسقاط القيد؟", "corpus": "postgrad-2021", "gold_articles": [10], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه لجنة الإشراف على الدكتوراه؟", "corpus": "diploma-2024", "gold_articles": [19], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه إجراءات مناقشة رسالة الدكتوراه؟", "corpus": "diploma-2024", "gold_articles": [21], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
+{"q": "إيه شروط منح الدرجة في الدبلوم؟", "corpus": "diploma-2024", "gold_articles": [12], "gold_pages": [], "note": "من عنوان المادة في اللائحة"}
